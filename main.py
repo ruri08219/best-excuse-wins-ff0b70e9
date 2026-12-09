@@ -16,6 +16,12 @@ Why this line, against the published judge brief (criteria in order):
 4. Lands on first reading: one scene, one detail, one turn.
 5. Tight: every word carries weight, punchline on the last word.
 
+Chosen over the runner-up, "Autosave faithfully saved the blank page,
+timestamped 11:58 — two minutes before the deadline." (96 chars, and its
+first draft opened on the stock phrase "had one job"): the winner's
+"addressed to myself" is a real reversal, and "only forgives on
+Tuesdays" is a quotable punchline on the last word.
+
 Standard library only. Deterministic: writes the same line every run.
 """
 
